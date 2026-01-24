@@ -1,0 +1,4 @@
+baseURL = 'https://tonitypes.com/'
+disableKinds = [ "taxonomy", "term" ]
+languageCode = 'en-us'
+title = 'ToniTypes Blog'
