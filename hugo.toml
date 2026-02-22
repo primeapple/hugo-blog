@@ -2,3 +2,6 @@ baseURL = 'https://tonitypes.com/'
 disableKinds = [ "taxonomy", "term" ]
 languageCode = 'en-us'
 title = 'ToniTypes Blog'
+
+[params]
+    homeText = "You just made a Hugo blog from scratch"
